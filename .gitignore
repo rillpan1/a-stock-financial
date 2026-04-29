@@ -1,0 +1,85 @@
+# Windows system files
+NTUSER.DAT*
+ntuser.*
+*.regtrans-ms
+*.blf
+*.TMContainer*
+AppData/
+Local Settings/
+Application Data/
+Cookies/
+SendTo/
+Recent/
+Searches/
+Saved Games/
+Desktop/
+Documents/
+Downloads/
+Pictures/
+Videos/
+Music/
+Favorites/
+Contacts/
+Links/
+3D Objects/
+WorkBuddy/
+
+# App configs and caches
+.VirtualBox/
+.agent-browser/
+.android/
+.antigravity/
+.bun/
+.cache/
+.cc-switch/
+.chromium-browser-snapshots/
+.claude-code-router/
+.claude/
+.codeverse/
+.config/
+.copilot/
+.docker/
+.freemind/
+.gemini/
+.jmc/
+.leigod/
+.marscode/
+.notebooklm/
+.openclaw-windclaw/
+.pcr-stats.json
+.ssh/
+.trae-cn/
+.vscode/
+.workbuddy/
+.zlibrary/
+zlibrary-to-notebooklm/
+
+# Project-specific temp files
+ai_completion/
+dexter/
+sangfor/
+trae/
+wall_street_analyst_system/
+install.sh
+quartus2.ini
+quartus2.qreg
+quartus_web_rules_file.txt
+qms-bmh*.bmp
+5NoREgoqh7Y
+iV72V2fdjta
+
+# IDE and editor
+.vscode/
+
+# Misc
+.aggressor.prop
+.claude.json
+.zenmap/
+My Documents/
+Apple/
+Creative Cloud Files/
+NetHood/
+PrintHood/
+Templates/
+WPS Cloud Files/
+「开始」菜单/
